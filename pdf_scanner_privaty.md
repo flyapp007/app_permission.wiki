@@ -1,11 +1,14 @@
 **Privacy Policy**
+
 Your privacy is important to Our App Service. Our Privacy Policy describes how we collect, use, disclose, transfer, and store your information when you use our applications downloaded from App Store and other third-party app stores. 
 By installing and using the apps, you agree to this privacy policy and give an explicit and informed consent to the processing. If you do not agree, please do not install and use the apps. We hope our policy is straightforward and easy-to-understand. Please take a minute to review the details of our privacy practices below.
 
 **WHAT INFORMATION WE COLLECT**
+
 We do not collect any personal identity information from you when you download our Android applications. To be specific, we do not require the consumers to get registered before downloading the application, nor do we keep track of the consumers' visits of our application, we even don't have a Server to store such information.
 
 **PERSONAL INFORMATION**
+
 We made apps with your privacy in mind, so we do not collect personal identity information about you. In other words, we do not collect information such as your name, address, phone number, email address.
 
 About your location, we need get your location to automatically show weather data at your location. In the request send to the server, it has only longitude/latitude values. None of your personal identity information attached in the request. This mean, the server only knows longitude/latitude values, doesn't know those values belong to who.
@@ -13,6 +16,7 @@ About your location, we need get your location to automatically show weather dat
 In situations, we guarantee that your personal identity information will only be used for contacting you and improving our services. We will never use such information (e.g., your name and email address) for any other purposes, such as to further market our products, or to disclose your personal information to a third party for commercial gains.
 
 **NON-PERSONAL INFORMATION**
+
 Non-personal information is data in a form that does not permit direct association with any specific individual, such as your Android ID, CPN model, memory size, your phone IMEI number, phone model, rom, phone operator, location, install, uninstall, frequency of use, etc.
 
 We may collect and use non-personal information in some circumstances. To have a better understanding in user’s behavior, solve problems in products and services, improve our products, services and advertising, we may collect non-personal information such as the data of install, frequency of use, country, equipment and channel. 
@@ -21,11 +25,13 @@ If non-personal information is combined with personal information, we treat the 
 
 
 **SOURCES OF INFORMATION AND PURPOSES OF USE**
+
 We collect information in order to provide you with better, higher-quality, and more personalized services. We also may obtain information about you (including personal information) from our business partners, such as vendors, and others.
 
 We also collect information you share with us from third-party social network providers, and technical and behavioral information about your use of the App. More information about the categories and sources of information is provided below.
 
 **INFORMATION YOU CHOOSE TO PROVIDE**
+
 For certain activities, such as when you register, upload content to the App, or contact us directly, you may provide some or all of the following information:
 Registration information, such as age, username and password, language, and email or phone number
 Profile information, such as name, social media account information, and profile image
@@ -57,6 +63,7 @@ Cookies, or such other technologies may include: "Pixel tags" which are tiny ima
 Other Sources. We may collect information about you from other publicly available sources.
 
 **HOW WE USE YOUR INFORMATION **
+
 This Information is generally used for the following purposes:
 For the technical provision of our Services in order to be able to provide you with a functioning user-friendly experience
 For tracking and responding to quality and safety matters
@@ -71,15 +78,18 @@ This Information is generally used for the following purposes:
 Monitoring and analyzing the effectiveness of our communications (including by identifying when emails sent to you have been received and read)
 
 **HOW WE SHARE YOUR INFORMATION**
+
 We are committed to maintaining your trust, and while we do not sell personal information to third parties, we want you to understand when and with whom we may share the information we collect for business purposes.
 Service Providers and Business Partners. We share the categories of personal information listed above with service providers and business partners to help us perform business operations and for business purposes, including research, payment processing and transaction fulfillment, database maintenance, administering contests and special offers, technology services, deliveries, email deployment, advertising, analytics, measurement, data storage and hosting, disaster recovery, search engine optimization, marketing, and data processing.
 For Legal Reasons. We may disclose your information to respond to subpoenas, court orders, legal process, law enforcement requests, legal claims, or government inquiries, and to protect and defend the rights, interests, safety, and security of our App Service, the platform, our affiliates, users, or the public. We may also share your information to enforce any terms applicable to the App, to exercise or defend any legal claims, and comply with any applicable law.
 With Your Consent. We may share information for other purposes pursuant to your consent or with your further direction. If you access third-party services, such as Facebook, or Twitter, to login to the App or to share information about your usage on the App with others, these third-party services may be able to collect information about you, including information about your activity on the App, and they may notify your connections on the third-party services about your use of the App, in accordance with their privacy policies. If you choose to engage in public activities on the App, you should be aware that any information you share may be read, collected, or used by other users. You should use caution in disclosing personal information while engaging. We are not responsible for the information you choose to submit.
 
 **THIRD PARTY ACCOUNTS **
+
 Our App Service does not store any other third part service passwords. Your account information is not disclosed to this app and you are free to cancel any of your social networking website connections with this app at any time.
 
 **YOUR RIGHTS** 
+
 We hereby inform you that you have, as available and except as limited under applicable law, the following rights under the GDPR in relation to your personal data:
 
 Right to access and rectification of personal data. You have the right to access and request that we rectify or amend incorrect or incomplete personal data about you that we have collected.
