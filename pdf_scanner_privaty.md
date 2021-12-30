@@ -84,11 +84,11 @@ Service Providers and Business Partners. We share the categories of personal inf
 For Legal Reasons. We may disclose your information to respond to subpoenas, court orders, legal process, law enforcement requests, legal claims, or government inquiries, and to protect and defend the rights, interests, safety, and security of our App Service, the platform, our affiliates, users, or the public. We may also share your information to enforce any terms applicable to the App, to exercise or defend any legal claims, and comply with any applicable law.
 With Your Consent. We may share information for other purposes pursuant to your consent or with your further direction. If you access third-party services, such as Facebook, or Twitter, to login to the App or to share information about your usage on the App with others, these third-party services may be able to collect information about you, including information about your activity on the App, and they may notify your connections on the third-party services about your use of the App, in accordance with their privacy policies. If you choose to engage in public activities on the App, you should be aware that any information you share may be read, collected, or used by other users. You should use caution in disclosing personal information while engaging. We are not responsible for the information you choose to submit.
 
-**THIRD PARTY ACCOUNTS **
+**THIRD PARTY ACCOUNTS**
 
 Our App Service does not store any other third part service passwords. Your account information is not disclosed to this app and you are free to cancel any of your social networking website connections with this app at any time.
 
-**YOUR RIGHTS** 
+**YOUR RIGHTS**
 
 We hereby inform you that you have, as available and except as limited under applicable law, the following rights under the GDPR in relation to your personal data:
 
@@ -102,17 +102,21 @@ We hereby inform you that you have, as available and except as limited under app
 * Right to file a complaint. You can contact and have the right to lodge a complaint with your local Data Protection Authority.
 
 **LEGAL BASIS FOR DATA PROCESSING **
+
 We process Personal Data for the purposes set out in this Privacy Policy, as described above. Our legal basis to process personal data includes processing that is: necessary for the performance of the contract with you (for example, to provide you with the services you request and to identify and authenticate you so you may use the Sites); necessary to comply with legal requirements (for example, to comply with applicable accounting rules and to make mandatory disclosures to law enforcement); necessary for our legitimate interests (for example, to manage our relationship with you, to ensure the security of our services, to communicate with you about our products and services); and based on consent by our customers (for example, to place certain cookies and to share your information with third parties for advertising purposes).
 
 In some instances, you may be required to provide us with Personal Data for processing as described above, in order for us to be able to provide you all of our services, and for you to use all the features of our App.
 
 **INTERNATIONAL TRANSFERS OF PERSONAL DATA**
+
 Our business may require us to transfer your Personal Data to countries outside of the European Economic Area (“EEA”), including to countries such as the United States or Singapore.
 
 **TRANSPARENCY AND CHOICE**
+
 You can also control which social websites you wish to share or upload.
 
 **CHANGES**
+
 Our Privacy Policy may change occasionally. We will not reduce your rights under this Privacy Policy without providing explicit, advance notice. We will post any privacy policy changes on this page and, in the event of significant changes, we will provide a more prominent notice (such as an email notification).
 
 If you have any questions regarding this Privacy Policy, please feel free to contact us through our developer account E-mail on App Store.
