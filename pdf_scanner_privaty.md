@@ -62,7 +62,7 @@ Third-Party Services. We may collect information about you from third-party serv
 Cookies, or such other technologies may include: "Pixel tags" which are tiny images that can be placed on a Web page or in our electronic communications to you in order to help us measure the effectiveness of our content by, for example, counting the number of individuals who visit us online or verifying whether you've opened one of our emails or seen one of our Web pages. "HTML5" may be used to store information on your computer or device about your website usage activities and to help determine how our Services are being used by our visitors, how the services can be improved and to customize our Services for our users.
 Other Sources. We may collect information about you from other publicly available sources.
 
-**HOW WE USE YOUR INFORMATION **
+**HOW WE USE YOUR INFORMATION**
 
 This Information is generally used for the following purposes:
 * For the technical provision of our Services in order to be able to provide you with a functioning user-friendly experience
@@ -101,7 +101,7 @@ We hereby inform you that you have, as available and except as limited under app
 * Right to object to your personal data being processed for direct marketing purposes. If we send you electronic marketing messages based on your consent or as otherwise permitted by applicable law, you may, at any time, withdraw such consent or declare your objection. Any electronic marketing messages you receive from us will include an opt-out mechanism within the message itself, e.g., an ‘unsubscribe’ link in the email you receive from us.
 * Right to file a complaint. You can contact and have the right to lodge a complaint with your local Data Protection Authority.
 
-**LEGAL BASIS FOR DATA PROCESSING **
+**LEGAL BASIS FOR DATA PROCESSING**
 
 We process Personal Data for the purposes set out in this Privacy Policy, as described above. Our legal basis to process personal data includes processing that is: necessary for the performance of the contract with you (for example, to provide you with the services you request and to identify and authenticate you so you may use the Sites); necessary to comply with legal requirements (for example, to comply with applicable accounting rules and to make mandatory disclosures to law enforcement); necessary for our legitimate interests (for example, to manage our relationship with you, to ensure the security of our services, to communicate with you about our products and services); and based on consent by our customers (for example, to place certain cookies and to share your information with third parties for advertising purposes).
 
