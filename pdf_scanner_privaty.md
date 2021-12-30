@@ -33,27 +33,27 @@ We also collect information you share with us from third-party social network pr
 **INFORMATION YOU CHOOSE TO PROVIDE**
 
 For certain activities, such as when you register, upload content to the App, or contact us directly, you may provide some or all of the following information:
-Registration information, such as age, username and password, language, and email or phone number
-Profile information, such as name, social media account information, and profile image
-Your phone and social network contacts, with your permission.
-Payment information, such as PayPal or other third-party payment information (where required for the purpose of payment)
-Information to verify an account 
-Any voluntary responses you provide, such as your opinions, suggestions, or modification and improvement ideas ("Feedback") through surveys or your participation in challenges, sweepstakes, or contests such as your gender, age, likeness, and preferences, or other similar requests
-Your opt-in choices and communication preferences
-User-generated content, including comments, photographs, videos, and items that you choose to upload or broadcast on the App (“User Content”)
-Other User Information: When using certain Services, you may choose to input or provide access to certain information about yourself, such as photographs, physical and health related information, or other information to enhance your experience of the Services we provide.
+* Registration information, such as age, username and password, language, and email or phone number
+* Profile information, such as name, social media account information, and profile image
+* Your phone and social network contacts, with your permission.
+* Payment information, such as PayPal or other third-party payment information (where required for the purpose of payment)
+* Information to verify an account 
+* Any voluntary responses you provide, such as your opinions, suggestions, or modification and improvement ideas ("Feedback") through surveys or your participation in challenges, sweepstakes, or contests such as your gender, age, likeness, and preferences, or other similar requests
+* Your opt-in choices and communication preferences
+* User-generated content, including comments, photographs, videos, and items that you choose to upload or broadcast on the App (“User Content”)
+* Other User Information: When using certain Services, you may choose to input or provide access to certain information about yourself, such as photographs, physical and health related information, or other information to enhance your experience of the Services we provide.
 
 INFORMATION COLLECTED BY AUTOMATED MEANS ("AUTOMATED INFORMATION")
 We may collect Automated Information through the use of cookies, and other technologies. Automated Information includes information such as:
-IP address
-Operating system used (for example: Android)
-Internal resolution of the browser window
-Device type
-Country code
-Identifiers associated with technologies that may uniquely identify your device or browser (e.g., IMEI/UDID and MAC address)
-Dates and times of access
-IDFA
-Subscription information
+* IP address
+* Operating system used (for example: Android)
+* Internal resolution of the browser window
+* Device type
+* Country code
+* Identifiers associated with technologies that may uniquely identify your device or browser (e.g., IMEI/UDID and MAC address)
+* Dates and times of access
+* IDFA
+* Subscription information
 
 We may receive the information described in this Privacy Policy from other sources, such as:
 Social Media. If you choose to link or sign up using your social network (such as Facebook, Twitter, Instagram), we may collect information from these social media services, including your contact lists for these services and information relating to your use of the App in relation to these services.
@@ -65,17 +65,17 @@ Other Sources. We may collect information about you from other publicly availabl
 **HOW WE USE YOUR INFORMATION **
 
 This Information is generally used for the following purposes:
-For the technical provision of our Services in order to be able to provide you with a functioning user-friendly experience
-For tracking and responding to quality and safety matters
-For marketing
-To provide you with a secure experience and to take measures to protect our website and mobile applications from cyber risks
-To uncover insights about your use of our website and mobile applications in order to improve our Services and features, including developing new products and features
-To facilitate your access to our website or mobile application
-To customize our Services for you
-To debugging/repair
-To help us better understand our current and potential customers so that we may market our Services accordingly
-Events and usage data are captured for our internal business analytics in order to understand how our users interact with our mobile applications and use our services. For example, we may capture when a user visits a screen, taps a button, permits notifications, upgrades, or otherwise interacts with the app
-Monitoring and analyzing the effectiveness of our communications (including by identifying when emails sent to you have been received and read)
+* For the technical provision of our Services in order to be able to provide you with a functioning user-friendly experience
+* For tracking and responding to quality and safety matters
+* For marketing
+* To provide you with a secure experience and to take measures to protect our website and mobile applications from cyber risks
+* To uncover insights about your use of our website and mobile applications in order to improve our Services and features, including developing new products and features
+* To facilitate your access to our website or mobile application
+* To customize our Services for you
+* To debugging/repair
+* To help us better understand our current and potential customers so that we may market our Services accordingly
+* Events and usage data are captured for our internal business analytics in order to understand how our users interact with our mobile applications and use our services. For example, we may capture when a user visits a screen, taps a button, permits notifications, upgrades, or otherwise interacts with the app
+* Monitoring and analyzing the effectiveness of our communications (including by identifying when emails sent to you have been received and read)
 
 **HOW WE SHARE YOUR INFORMATION**
 
@@ -92,14 +92,14 @@ Our App Service does not store any other third part service passwords. Your acco
 
 We hereby inform you that you have, as available and except as limited under applicable law, the following rights under the GDPR in relation to your personal data:
 
-Right to access and rectification of personal data. You have the right to access and request that we rectify or amend incorrect or incomplete personal data about you that we have collected.
-Right to withdraw your consent to process your personal data. Should we have processed your personal data based on your consent, you can withdraw such consent at any time by contacting us through our developer account E-mail on App Store or by other means enabled within our Services. Please note that such withdrawal will not affect the legality of the processing of your personal data made prior to such withdrawal.
-Right to erasure of personal data. You have the right to request that we erase all of your personal data that we have collected during your use of our Services. Please be aware that certain data erasure services may be unavailable to you.
-Right to portability of your personal data. You have the right to request that we give you the personal data that you have provided to us if such data has been processed based on your consent or based on a contract concluded with us and such personal data has been processed by automated means. If you make such a request, we will provide you with all of your personal data that we collected in a structured machine-readable form. You are also entitled to request that we transfer such personal data to a new controller if it is technically possible.
-Right to restriction of processing of personal data. You have the right to request that we restrict the processing of your personal data in certain cases until your request that we erase or change your personal data or other objection is processed.
-Right to object to the processing of your personal data. If you feel that the processing of your personal data based on our legitimate interest is not proportional to your rights, you can object to such processing and request that we provide you with compelling legitimate grounds for such processing.
-Right to object to your personal data being processed for direct marketing purposes. If we send you electronic marketing messages based on your consent or as otherwise permitted by applicable law, you may, at any time, withdraw such consent or declare your objection. Any electronic marketing messages you receive from us will include an opt-out mechanism within the message itself, e.g., an ‘unsubscribe’ link in the email you receive from us.
-Right to file a complaint. You can contact and have the right to lodge a complaint with your local Data Protection Authority.
+* Right to access and rectification of personal data. You have the right to access and request that we rectify or amend incorrect or incomplete personal data about you that we have collected.
+* Right to withdraw your consent to process your personal data. Should we have processed your personal data based on your consent, you can withdraw such consent at any time by contacting us through our developer account E-mail on App Store or by other means enabled within our Services. Please note that such withdrawal will not affect the legality of the processing of your personal data made prior to such withdrawal.
+* Right to erasure of personal data. You have the right to request that we erase all of your personal data that we have collected during your use of our Services. Please be aware that certain data erasure services may be unavailable to you.
+* Right to portability of your personal data. You have the right to request that we give you the personal data that you have provided to us if such data has been processed based on your consent or based on a contract concluded with us and such personal data has been processed by automated means. If you make such a request, we will provide you with all of your personal data that we collected in a structured machine-readable form. You are also entitled to request that we transfer such personal data to a new controller if it is technically possible.
+* Right to restriction of processing of personal data. You have the right to request that we restrict the processing of your personal data in certain cases until your request that we erase or change your personal data or other objection is processed.
+* Right to object to the processing of your personal data. If you feel that the processing of your personal data based on our legitimate interest is not proportional to your rights, you can object to such processing and request that we provide you with compelling legitimate grounds for such processing.
+* Right to object to your personal data being processed for direct marketing purposes. If we send you electronic marketing messages based on your consent or as otherwise permitted by applicable law, you may, at any time, withdraw such consent or declare your objection. Any electronic marketing messages you receive from us will include an opt-out mechanism within the message itself, e.g., an ‘unsubscribe’ link in the email you receive from us.
+* Right to file a complaint. You can contact and have the right to lodge a complaint with your local Data Protection Authority.
 
 **LEGAL BASIS FOR DATA PROCESSING **
 We process Personal Data for the purposes set out in this Privacy Policy, as described above. Our legal basis to process personal data includes processing that is: necessary for the performance of the contract with you (for example, to provide you with the services you request and to identify and authenticate you so you may use the Sites); necessary to comply with legal requirements (for example, to comply with applicable accounting rules and to make mandatory disclosures to law enforcement); necessary for our legitimate interests (for example, to manage our relationship with you, to ensure the security of our services, to communicate with you about our products and services); and based on consent by our customers (for example, to place certain cookies and to share your information with third parties for advertising purposes).
